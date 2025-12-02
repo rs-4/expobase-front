@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://expobase.app/</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expobase.app/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expobase.app/?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expobase.app/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://expobase.app/?lang=it"/>
+  </url>
+
+  <!-- Privacy Policy -->
+  <url>
+    <loc>https://expobase.app/privacy</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expobase.app/privacy?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expobase.app/privacy?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expobase.app/privacy?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://expobase.app/privacy?lang=it"/>
+  </url>
+
+  <!-- Terms of Service -->
+  <url>
+    <loc>https://expobase.app/terms</loc>
+    <lastmod>2024-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://expobase.app/terms?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://expobase.app/terms?lang=fr"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://expobase.app/terms?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://expobase.app/terms?lang=it"/>
+  </url>
+
+</urlset>

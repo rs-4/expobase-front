@@ -1,0 +1,165 @@
+{
+    "translation": {
+        "nav": {
+            "home": "Accueil",
+            "jobs": "Emplois",
+            "press": "Presse",
+            "manage_subscription": "Gérer l'abonnement",
+            "login": "Se connecter"
+        },
+        "hero": {
+            "badge": "Approuvé par 5K+ développeurs",
+            "pill": "✨ Boilerplate Production-Ready",
+            "title": "Créez votre app mobile en jours, pas en mois",
+            "subtitle": "Boilerplate moderne Expo + Supabase avec authentification, base de données, temps réel et stockage. Lancez plus vite avec du code prêt pour la production.",
+            "cta": "Commencer"
+        },
+        "features": {
+            "title": "Tout ce dont vous avez besoin pour livrer rapidement",
+            "subtitle": "Toutes les fonctionnalités essentielles pour les apps mobiles modernes.",
+            "auth": {
+                "title": "Authentification",
+                "description": "Système d'auth complet avec Supabase. Email, connexions sociales, magic links et gestion de session inclus."
+            },
+            "database": {
+                "title": "Base de données",
+                "description": "Base de données Supabase pré-configurée avec types TypeScript, Row Level Security et subscriptions temps réel."
+            },
+            "realtime": {
+                "title": "Temps réel",
+                "description": "Subscriptions temps réel intégrées pour les mises à jour en direct. Parfait pour le chat, notifications et fonctionnalités collaboratives."
+            },
+            "storage": {
+                "title": "Stockage",
+                "description": "Upload et gestion de fichiers avec Supabase Storage. Images, vidéos, documents - tout est géré parfaitement."
+            },
+            "analysis": {
+                "title": "Type Safety",
+                "description": "Support TypeScript complet avec types auto-générés depuis votre schéma de base de données."
+            }
+        },
+        "testimonials": {
+            "influencers_title": "Adoré par les développeurs du monde entier",
+            "users_title": "Rejoignez 5000+ développeurs qui construisent avec Expobase",
+            "users_subtitle": "Expédiez votre app plus vite avec notre boilerplate production-ready.",
+            "reviews": {
+                "1": "M'a économisé des semaines de configuration. L'auth et la BDD fonctionnent directement !",
+                "2": "L'intégration TypeScript est parfaite. Les types auto-générés de Supabase changent la donne.",
+                "3": "J'ai lancé mon app en 3 jours grâce à Expobase. Meilleur boilerplate que j'ai utilisé.",
+                "4": "Code propre, excellente documentation. Enfin un boilerplate qui ne semble pas surchargé.",
+                "5": "Les fonctionnalités temps réel fonctionnent parfaitement. Je recommande vivement pour tout projet Expo.",
+                "6": "Vaut chaque centime. Le temps économisé sur l'auth seul se paie."
+            }
+        },
+        "dark_mode": {
+            "badge": "🌙 Mode Sombre",
+            "title": "Magnifique Mode Sombre inclus ! ✨",
+            "subtitle": "Design élégant qui fonctionne parfaitement en thèmes clair et sombre."
+        },
+        "ratings": {
+            "title": "Plus de 5000 développeurs font confiance à Expobase",
+            "subtitle": "Le Boilerplate Expo + Supabase #1"
+        },
+        "trial": {
+            "title": "COMMENCEZ À CONSTRUIRE AUJOURD'HUI",
+            "subtitle": "Obtenez un accès instantané au boilerplate complet et commencez à expédier des fonctionnalités au lieu de configurer l'infrastructure.",
+            "email_placeholder": "Entrez votre email",
+            "cta": "Obtenir Expobase Maintenant",
+            "disclaimer": "Accès instantané. Code source inclus. Mises à jour à vie."
+        },
+        "footer": {
+            "product": "Produit",
+            "features": "Fonctionnalités",
+            "integrations": "Intégrations",
+            "pricing": "Tarifs",
+            "changelog": "Journal des modifications",
+            "company": "Entreprise",
+            "about": "À propos",
+            "careers": "Carrières",
+            "blog": "Blog",
+            "contact": "Contact",
+            "resources": "Ressources",
+            "documentation": "Documentation",
+            "help_center": "Centre d'aide",
+            "community": "Communauté",
+            "legal": "Légal",
+            "privacy": "Politique de confidentialité",
+            "terms": "Conditions d'utilisation",
+            "security": "Sécurité",
+            "support": "Support",
+            "copyright": "© 2025 Expobase Inc. Tous droits réservés."
+        },
+        "app_store": {
+            "download_on": "Télécharger dans",
+            "app_store": "App Store",
+            "get_it_on": "DISPONIBLE SUR",
+            "google_play": "Google Play"
+        },
+        "privacy": {
+            "title": "Politique de confidentialité",
+            "last_updated": "Dernière mise à jour",
+            "intro_title": "Introduction",
+            "intro_text": "Expobase (\"nous\", \"notre\" ou \"nos\") s'engage à protéger votre vie privée. Cette politique de confidentialité explique comment nous collect ons, utilisons, divulguons et protégeons vos informations lorsque vous utilisez notre boilerplate et notre site web.",
+            "collect_title": "Informations que nous collectons",
+            "collect_text": "Nous pouvons collecter des informations vous concernant de différentes manières. Les informations que nous pouvons collecter via l'application incluent :",
+            "collect_personal": "Données personnelles : Informations d'identification personnelle, telles que votre nom, adresse e-mail et informations démographiques que vous nous fournissez volontairement.",
+            "collect_health": "Données d'utilisation : Informations sur la façon dont vous utilisez le boilerplate, créez des applications et interagissez avec nos services.",
+            "collect_derivative": "Données dérivées : Informations que nos serveurs collectent automatiquement lorsque vous accédez à l'application, telles que votre adresse IP, votre type de navigateur, votre système d'exploitation, vos heures d'accès et les pages que vous avez consultées directement avant et après avoir accédé à l'application.",
+            "use_title": "Utilisation de vos informations",
+            "use_text": "Avoir des informations précises vous concernant nous permet de vous fournir une expérience fluide, efficace et personnalisée. Nous pouvons utiliser les informations collectées vous concernant via l'application pour :",
+            "use_account": "Créer et gérer votre compte.",
+            "use_payments": "Traiter vos paiements et remboursements.",
+            "use_recommendations": "Vous fournir un support technique et des mises à jour.",
+            "use_email": "Vous envoyer des e-mails concernant votre compte ou votre commande.",
+            "use_transactions": "Exécuter et gérer les achats, commandes, paiements et autres transactions liées à l'application."
+        },
+        "terms": {
+            "title": "Conditions d'utilisation",
+            "last_updated": "Dernière mise à jour",
+            "agreement_title": "Accord aux conditions",
+            "agreement_text": "Ces conditions d'utilisation constituent un accord juridiquement contraignant conclu entre vous, personnellement ou au nom d'une entité (\"vous\") et Expobase (\"nous\", \"notre\" ou \"nos\"), concernant votre accès et votre utilisation du boilerplate Expobase et du site web.",
+            "ip_title": "Droits de propriété intellectuelle",
+            "ip_text": "Sauf indication contraire, l'application est notre propriété et tout le code source, les bases de données, les fonctionnalités, les logiciels, les conceptions de sites web, l'audio, la vidéo, le texte, les photographies et les graphiques de l'application (collectivement, le \"Contenu\") et les marques commerciales, les marques de service et les logos qu'ils contiennent (les \"Marques\") sont détenus ou contrôlés par nous ou sous licence pour nous, et sont protégés par les lois sur le droit d'auteur et les marques commerciales.",
+            "user_title": "Déclarations de l'utilisateur",
+            "user_text": "En utilisant l'application, vous déclarez et garantissez que :",
+            "user_accurate": "Toutes les informations d'inscription que vous soumettez seront vraies, exactes, actuelles et complètes.",
+            "user_maintain": "Vous maintiendrez l'exactitude de ces informations et mettrez à jour rapidement ces informations d'inscription si nécessaire.",
+            "user_legal": "Vous avez la capacité juridique et vous acceptez de vous conformer à ces conditions d'utilisation.",
+            "user_minor": "Vous n'êtes pas mineur dans la juridiction dans laquelle vous résidez.",
+            "user_automated": "Vous n'accéderez pas à l'application par des moyens automatisés ou non humains, que ce soit via un robot, un script ou autre."
+        },
+        "support": {
+            "title": "Contacter le Support",
+            "last_updated": "Dernière mise à jour",
+            "subtitle": "Vous avez une question ou besoin d'aide ? Envoyez-nous un message et nous vous répondrons dans les plus brefs délais.",
+            "meta_description": "Contactez le support Expobase pour obtenir de l'aide avec le boilerplate, les problèmes techniques et les questions générales. Notre équipe est là pour vous aider.",
+            "form": {
+                "name": "Votre Nom",
+                "name_placeholder": "Jean Dupont",
+                "email": "Adresse Email",
+                "email_placeholder": "jean@example.com",
+                "subject": "Sujet",
+                "subject_placeholder": "Comment pouvons-nous vous aider ?",
+                "message": "Message",
+                "message_placeholder": "Parlez-nous de votre question ou problème...",
+                "submit": "Envoyer le Message",
+                "sending": "Envoi en cours...",
+                "success": "Merci ! Votre message a été envoyé avec succès. Nous vous répondrons bientôt.",
+                "error": "Oups ! Une erreur s'est produite. Veuillez réessayer plus tard."
+            },
+            "validation": {
+                "name_required": "Veuillez entrer votre nom",
+                "email_required": "Veuillez entrer votre adresse email",
+                "email_invalid": "Veuillez entrer une adresse email valide",
+                "subject_required": "Veuillez entrer un sujet",
+                "message_required": "Veuillez entrer votre message",
+                "message_min": "Le message doit contenir au moins 10 caractères"
+            }
+        },
+        "not_found": {
+            "title": "Page introuvable",
+            "description": "La page que vous recherchez n'existe pas.",
+            "button": "Retour à l'accueil"
+        }
+    }
+}

@@ -1,0 +1,132 @@
+{
+    "translation": {
+        "nav": {
+            "home": "Home",
+            "jobs": "Lavoro",
+            "press": "Stampa",
+            "manage_subscription": "Gestisci abbonamento",
+            "login": "Accedi"
+        },
+        "hero": {
+            "badge": "Fidato da 5K+ sviluppatori",
+            "pill": "✨ Boilerplate Production-Ready",
+            "title": "Costruisci la tua app mobile in giorni, non mesi",
+            "subtitle": "Boilerplate moderno Expo + Supabase con autenticazione, database, real-time e storage. Lancia più velocemente con codice pronto per la produzione.",
+            "cta": "Inizia"
+        },
+        "features": {
+            "title": "Tutto ciò di cui hai bisogno per spedire velocemente",
+            "subtitle": "Tutte le funzionalità essenziali per app mobili moderne.",
+            "auth": {
+                "title": "Autenticazione",
+                "description": "Sistema di autenticazione completo con Supabase. Email, login social, magic link e gestione sessioni inclusi."
+            },
+            "database": {
+                "title": "Database",
+                "description": "Database Supabase preconfigurato con tipi TypeScript, Row Level Security e sottoscrizioni real-time."
+            },
+            "realtime": {
+                "title": "Real-time",
+                "description": "Sottoscrizioni real-time integrate per aggiornamenti in tempo reale. Perfetto per chat, notifiche e funzionalità collaborative."
+            },
+            "storage": {
+                "title": "Storage",
+                "description": "Caricamento e gestione file con Supabase Storage. Immagini, video, documenti - tutto gestito perfettamente."
+            },
+            "analysis": {
+                "title": "Type Safety",
+                "description": "Supporto TypeScript completo con tipi auto-generati dal tuo schema database."
+            }
+        },
+        "testimonials": {
+            "influencers_title": "Amato dagli sviluppatori in tutto il mondo",
+            "users_title": "Unisciti a 5000+ sviluppatori che costruiscono con Expobase",
+            "users_subtitle": "Spedisci la tua app più velocemente con il nostro boilerplate production-ready.",
+            "reviews": {
+                "1": "Mi ha risparmiato settimane di configurazione. L'autenticazione e il database funzionano subito!",
+                "2": "L'integrazione TypeScript è perfetta. I tipi auto-generati da Supabase cambiano le regole del gioco.",
+                "3": "Ho lanciato la mia app in 3 giorni grazie a Expobase. Miglior boilerplate che ho usato.",
+                "4": "Codice pulito, ottima documentazione. Finalmente un boilerplate che non sembra gonfio.",
+                "5": "Le funzionalità real-time funzionano perfettamente. Raccomando caldamente per qualsiasi progetto Expo.",
+                "6": "Vale ogni centesimo. Il tempo risparmiato solo sull'auth si ripaga da solo."
+            }
+        },
+        "dark_mode": {
+            "badge": "🌙 Modalità Scura",
+            "title": "Bellissima Modalità Scura inclusa! ✨",
+            "subtitle": "Design elegante che funziona perfettamente in temi chiari e scuri."
+        },
+        "ratings": {
+            "title": "Oltre 5000 sviluppatori si fidano di Expobase",
+            "subtitle": "Il Boilerplate Expo + Supabase #1"
+        },
+        "trial": {
+            "title": "INIZIA A COSTRUIRE OGGI",
+            "subtitle": "Ottieni accesso istantaneo al boilerplate completo e inizia a spedire funzionalità invece di configurare l'infrastruttura.",
+            "email_placeholder": "Inserisci la tua email",
+            "cta": "Ottieni Expobase Ora",
+            "disclaimer": "Accesso istantaneo. Codice sorgente incluso. Aggiornamenti a vita."
+        },
+        "footer": {
+            "product": "Prodotto",
+            "features": "Funzionalità",
+            "integrations": "Integrazioni",
+            "pricing": "Prezzi",
+            "changelog": "Registro modifiche",
+            "company": "Azienda",
+            "about": "Chi siamo",
+            "careers": "Carriere",
+            "blog": "Blog",
+            "contact": "Contatto",
+            "resources": "Risorse",
+            "documentation": "Documentazione",
+            "help_center": "Centro Assistenza",
+            "community": "Comunità",
+            "legal": "Legale",
+            "privacy": "Informativa Privacy",
+            "terms": "Termini di Servizio",
+            "security": "Sicurezza",
+            "support": "Supporto",
+            "copyright": "© 2025 Expobase Inc. Tutti i diritti riservati."
+        },
+        "app_store": {
+            "download_on": "Scarica su",
+            "app_store": "App Store",
+            "get_it_on": "DISPONIBILE SU",
+            "google_play": "Google Play"
+        },
+        "support": {
+            "title": "Contatta il Supporto",
+            "last_updated": "Ultimo aggiornamento",
+            "subtitle": "Hai una domanda o hai bisogno di aiuto? Inviaci un messaggio e ti risponderemo il prima possibile.",
+            "meta_description": "Contatta il supporto Expobase per aiuto con il boilerplate, problemi tecnici e domande generali. Il nostro team è qui per assisterti.",
+            "form": {
+                "name": "Il Tuo Nome",
+                "name_placeholder": "Mario Rossi",
+                "email": "Indirizzo Email",
+                "email_placeholder": "mario@example.com",
+                "subject": "Oggetto",
+                "subject_placeholder": "Come possiamo aiutarti?",
+                "message": "Messaggio",
+                "message_placeholder": "Raccontaci di più sulla tua domanda o problema...",
+                "submit": "Invia Messaggio",
+                "sending": "Invio in corso...",
+                "success": "Grazie! Il tuo messaggio è stato inviato con successo. Ti risponderemo presto.",
+                "error": "Ops! Qualcosa è andato storto. Per favore riprova più tardi."
+            },
+            "validation": {
+                "name_required": "Per favore inserisci il tuo nome",
+                "email_required": "Per favore inserisci il tuo indirizzo email",
+                "email_invalid": "Per favore inserisci un indirizzo email valido",
+                "subject_required": "Per favore inserisci un oggetto",
+                "message_required": "Per favore inserisci il tuo messaggio",
+                "message_min": "Il messaggio deve contenere almeno 10 caratteri"
+            }
+        },
+        "not_found": {
+            "title": "Pagina non trovata",
+            "description": "La pagina che stai cercando non esiste.",
+            "button": "Torna alla home"
+        }
+    }
+}

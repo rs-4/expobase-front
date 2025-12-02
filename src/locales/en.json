@@ -1,0 +1,165 @@
+{
+    "translation": {
+        "nav": {
+            "home": "Home",
+            "jobs": "Jobs",
+            "press": "Press",
+            "manage_subscription": "Manage Subscription",
+            "login": "Log in"
+        },
+        "hero": {
+            "badge": "Trusted by 5K+ developers",
+            "pill": "✨ Production-Ready Boilerplate",
+            "title": "Build your mobile app in days, not months",
+            "subtitle": "Modern Expo + Supabase boilerplate with authentication, database, real-time, and storage. Launch faster with production-ready code.",
+            "cta": "Get Started"
+        },
+        "features": {
+            "title": "Everything you need to ship fast",
+            "subtitle": "All the essential features for modern mobile apps.",
+            "auth": {
+                "title": "Authentication",
+                "description": "Complete auth system with Supabase. Email, social logins, magic links, and session management out of the box."
+            },
+            "database": {
+                "title": "Database",
+                "description": "Pre-configured Supabase database with TypeScript types, Row Level Security, and real-time subscriptions."
+            },
+            "realtime": {
+                "title": "Real-time",
+                "description": "Built-in real-time subscriptions for live updates. Perfect for chat, notifications, and collaborative features."
+            },
+            "storage": {
+                "title": "Storage",
+                "description": "File upload and management with Supabase Storage. Images, videos, documents - all handled seamlessly."
+            },
+            "analysis": {
+                "title": "Type Safety",
+                "description": "Full TypeScript support with auto-generated types from your database schema."
+            }
+        },
+        "testimonials": {
+            "influencers_title": "Loved by developers worldwide",
+            "users_title": "Join 5,000+ developers building with Expobase",
+            "users_subtitle": "Ship your app faster with our production-ready boilerplate.",
+            "reviews": {
+                "1": "Saved me weeks of setup time. Authentication and database just work out of the box!",
+                "2": "The TypeScript integration is perfect. Auto-generated types from Supabase are a game changer.",
+                "3": "Launched my app in 3 days thanks to Expobase. Best boilerplate I've used.",
+                "4": "Clean code, great documentation. Finally a boilerplate that doesn't feel bloated.",
+                "5": "The real-time features work flawlessly. Highly recommend for any Expo project.",
+                "6": "Worth every penny. The time saved on auth alone pays for itself."
+            }
+        },
+        "dark_mode": {
+            "badge": "🌙 Dark Mode",
+            "title": "Beautiful Dark Mode included! ✨",
+            "subtitle": "Sleek design that works perfectly in light and dark themes."
+        },
+        "ratings": {
+            "title": "Over 5,000 developers trust Expobase",
+            "subtitle": "The #1 Expo + Supabase Boilerplate"
+        },
+        "trial": {
+            "title": "START BUILDING TODAY",
+            "subtitle": "Get instant access to the complete boilerplate and start shipping features instead of setting up infrastructure.",
+            "email_placeholder": "Enter your email",
+            "cta": "Get Expobase Now",
+            "disclaimer": "Instant access. Source code included. Lifetime updates."
+        },
+        "footer": {
+            "product": "Product",
+            "features": "Features",
+            "integrations": "Integrations",
+            "pricing": "Pricing",
+            "changelog": "Changelog",
+            "company": "Company",
+            "about": "About",
+            "careers": "Careers",
+            "blog": "Blog",
+            "contact": "Contact",
+            "resources": "Resources",
+            "documentation": "Documentation",
+            "help_center": "Help Center",
+            "community": "Community",
+            "legal": "Legal",
+            "privacy": "Privacy Policy",
+            "terms": "Terms of Service",
+            "security": "Security",
+            "support": "Support",
+            "copyright": "© 2025 Expobase Inc. All rights reserved."
+        },
+        "app_store": {
+            "download_on": "Download on the",
+            "app_store": "App Store",
+            "get_it_on": "GET IT ON",
+            "google_play": "Google Play"
+        },
+        "privacy": {
+            "title": "Privacy Policy",
+            "last_updated": "Last updated",
+            "intro_title": "Introduction",
+            "intro_text": "Expobase (\"we\", \"our\", or \"us\") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our boilerplate and website.",
+            "collect_title": "Information We Collect",
+            "collect_text": "We may collect information about you in a variety of ways. The information we may collect via the Application includes:",
+            "collect_personal": "Personal Data: Personally identifiable information, such as your name, email address, and demographic information that you voluntarily give to us.",
+            "collect_health": "Usage Data: Information about how you use the boilerplate, build apps, and interact with our services.",
+            "collect_derivative": "Derivative Data: Information our servers automatically collect when you access the Application, such as your IP address, your browser type, your operating system, your access times, and the pages you have viewed directly before and after accessing the Application.",
+            "use_title": "Use of Your Information",
+            "use_text": "Having accurate information about you permits us to provide you with a smooth, efficient, and customized experience. We may use information collected about you via the Application to:",
+            "use_account": "Create and manage your account.",
+            "use_payments": "Process your payments and refunds.",
+            "use_recommendations": "Provide you with technical support and updates.",
+            "use_email": "Email you regarding your account or order.",
+            "use_transactions": "Fulfill and manage purchases, orders, payments, and other transactions related to the Application."
+        },
+        "terms": {
+            "title": "Terms of Service",
+            "last_updated": "Last updated",
+            "agreement_title": "Agreement to Terms",
+            "agreement_text": "These Terms of Service constitute a legally binding agreement made between you, whether personally or on behalf of an entity (\"you\") and Expobase (\"we,\" \"us\" or \"our\"), concerning your access to and use of the Expobase boilerplate and website.",
+            "ip_title": "Intellectual Property Rights",
+            "ip_text": "Unless otherwise indicated, the Application is our proprietary property and all source code, databases, functionality, software, website designs, audio, video, text, photographs, and graphics on the Application (collectively, the \"Content\") and the trademarks, service marks, and logos contained therein (the \"Marks\") are owned or controlled by us or licensed to us, and are protected by copyright and trademark laws.",
+            "user_title": "User Representations",
+            "user_text": "By using the Application, you represent and warrant that:",
+            "user_accurate": "All registration information you submit will be true, accurate, current, and complete.",
+            "user_maintain": "You will maintain the accuracy of such information and promptly update such registration information as necessary.",
+            "user_legal": "You have the legal capacity and you agree to comply with these Terms of Service.",
+            "user_minor": "You are not a minor in the jurisdiction in which you reside.",
+            "user_automated": "You will not access the Application through automated or non-human means, whether through a bot, script, or otherwise."
+        },
+        "support": {
+            "title": "Contact Support",
+            "last_updated": "Last updated",
+            "subtitle": "Have a question or need help? Send us a message and we'll get back to you as soon as possible.",
+            "meta_description": "Contact Expobase support for help with the boilerplate, technical issues, and general inquiries. Our team is here to assist you.",
+            "form": {
+                "name": "Your Name",
+                "name_placeholder": "John Doe",
+                "email": "Email Address",
+                "email_placeholder": "john@example.com",
+                "subject": "Subject",
+                "subject_placeholder": "How can we help you?",
+                "message": "Message",
+                "message_placeholder": "Tell us more about your question or issue...",
+                "submit": "Send Message",
+                "sending": "Sending...",
+                "success": "Thank you! Your message has been sent successfully. We'll get back to you soon.",
+                "error": "Oops! Something went wrong. Please try again later."
+            },
+            "validation": {
+                "name_required": "Please enter your name",
+                "email_required": "Please enter your email address",
+                "email_invalid": "Please enter a valid email address",
+                "subject_required": "Please enter a subject",
+                "message_required": "Please enter your message",
+                "message_min": "Message must be at least 10 characters"
+            }
+        },
+        "not_found": {
+            "title": "Page not found",
+            "description": "The page you are looking for does not exist.",
+            "button": "Go back home"
+        }
+    }
+}

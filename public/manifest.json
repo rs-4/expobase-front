@@ -1,0 +1,58 @@
+{
+  "short_name": "Expobase",
+  "name": "Expobase - AI Calorie Tracker",
+  "description": "Track your calories with just a picture. The most advanced AI-powered nutrition and calorie tracking app.",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#8b5cf6",
+  "background_color": "#0a0a0a",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en-US",
+  "categories": [
+    "health",
+    "fitness",
+    "lifestyle",
+    "food"
+  ],
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.expobase.app"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/app/expobase/id123456789"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "logo512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "label": "Expobase App Screenshot"
+    }
+  ]
+}
